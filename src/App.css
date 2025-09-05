@@ -1,0 +1,143 @@
+/* Import Poppins font from Google Fonts for a modern and clean style */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Global styling for body and chat, with font, background, and text alignment */
+body, .chat {
+    font-family: 'Poppins', sans-serif; 
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    background-image: url(../resources/wallpaper.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+
+/* Center the chat box horizontally and vertically */
+#root {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-bottom: 0 !important;
+}
+
+p {
+    margin-top: 0;
+}
+
+/* Chat container with dimensions, rounded corners, and shadow for a card-like look */
+.chat {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    height: 500px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Style for user selection buttons at the top of the chat */
+.user-selection {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    background-color: #eee;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-selection button {
+    padding: 5px 10px;
+    border: none;
+    background-color: #ddd;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.user-selection button.active {
+    background-color: #4a90e2;
+    color: #fff;
+}
+
+.user-selection button:hover {
+    background-color: #ccc;
+}
+
+/* Styles for the messages list with scrollable area */
+.messages-list {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #fff;
+}
+
+/* Styles for the message input area */
+.message-input {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+    background-color: #eee;
+}
+
+.message-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-right: 10px;
+    font-size: 14px;
+}
+
+.message-input input:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+.message-input button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #4a90e2;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.message-input button:hover {
+    background-color: #357ab7;
+}
+
+/* Individual message styling */
+.message {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.message p {
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: #e1f5fe;
+    align-self: flex-start;
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+/* Message styling for different users */
+.message.Elon p {
+    background-color: #d1eaff;
+    align-self: flex-start;
+}
+
+.message.Mark p {
+    background-color: #c8e6c9;
+    align-self: flex-end;
+}
+
